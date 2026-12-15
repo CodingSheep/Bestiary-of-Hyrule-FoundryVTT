@@ -1,8 +1,15 @@
-2026/11/18-02:20:38.991532 78d3727fc6c0 Recovering log #288
-2026/11/18-02:20:38.997247 78d3727fc6c0 Delete type=3 #287
-2026/11/18-02:20:38.997296 78d3727fc6c0 Delete type=0 #288
-2026/11/18-02:37:09.778040 78d358dff6c0 Level-0 table #292: started
-2026/11/18-02:37:09.778232 78d358dff6c0 Level-0 table #292: 0 bytes OK
-2026/11/18-02:37:09.781125 78d358dff6c0 Delete type=0 #290
-2026/11/18-02:37:09.787164 78d358dff6c0 Manual compaction at level-0 from '!actors!1iLlxDHbtOdEpeFa' @ 72057594037927935 : 1 .. '!folders!wcVpj4CCtVYqiGfX' @ 0 : 0; will stop at (end)
-2026/11/18-02:37:09.787209 78d358dff6c0 Manual compaction at level-1 from '!actors!1iLlxDHbtOdEpeFa' @ 72057594037927935 : 1 .. '!folders!wcVpj4CCtVYqiGfX' @ 0 : 0; will stop at (end)
+2026/12/15-03:47:51.646584 767b6d3ff6c0 Recovering log #291
+2026/12/15-03:47:51.652412 767b6d3ff6c0 Delete type=3 #289
+2026/12/15-03:47:51.652457 767b6d3ff6c0 Delete type=0 #291
+2026/12/15-05:12:32.081519 767b467ff6c0 Level-0 table #296: started
+2026/12/15-05:12:32.084107 767b467ff6c0 Level-0 table #296: 47322 bytes OK
+2026/12/15-05:12:32.086666 767b467ff6c0 Delete type=0 #294
+2026/12/15-05:12:32.089689 767b467ff6c0 Manual compaction at level-0 from '!actors!1iLlxDHbtOdEpeFa' @ 72057594037927935 : 1 .. '!folders!wcVpj4CCtVYqiGfX' @ 0 : 0; will stop at (end)
+2026/12/15-05:12:32.130615 767b467ff6c0 Manual compaction at level-1 from '!actors!1iLlxDHbtOdEpeFa' @ 72057594037927935 : 1 .. '!folders!wcVpj4CCtVYqiGfX' @ 0 : 0; will stop at '!actors.items!zvCwmgwDaF52qpt4.7aRB24zqiNNnsvNI' @ 5889 : 1
+2026/12/15-05:12:32.130623 767b467ff6c0 Compacting 1@1 + 1@2 files
+2026/12/15-05:12:32.137377 767b467ff6c0 Generated table #297@1: 395 keys, 314592 bytes
+2026/12/15-05:12:32.137387 767b467ff6c0 Compacted 1@1 + 1@2 files => 314592 bytes
+2026/12/15-05:12:32.148609 767b467ff6c0 compacted to: files[ 0 0 1 0 0 0 0 ]
+2026/12/15-05:12:32.148698 767b467ff6c0 Delete type=2 #252
+2026/12/15-05:12:32.148816 767b467ff6c0 Delete type=2 #296
+2026/12/15-05:12:32.154475 767b467ff6c0 Manual compaction at level-1 from '!actors.items!zvCwmgwDaF52qpt4.7aRB24zqiNNnsvNI' @ 5889 : 1 .. '!folders!wcVpj4CCtVYqiGfX' @ 0 : 0; will stop at (end)
