@@ -4,6 +4,8 @@ A module implementation of Vorthas's *Bestiary of Hyrule*, which is intended to 
 - [The Legend of Zelda Master Bestiary](https://scribe.pf2.tools/v/fHJdj0vc-legend-of-zelda-master-bestiary)
 - [People of Hyrule](https://scribe.pf2.tools/v/zW46FlVl-people-of-hyrule)
 
+Versioning is based on the versioning of the Changelog.
+
 The documents above have been condensed internally into the Hyrule Monster Core Compendium and the Hyrule NPC Core Compendium.
 
 # Requirements
